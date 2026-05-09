@@ -29,7 +29,7 @@ frozenlist==1.4.0
 filelock==3.13.1
 fsspec==2024.2.0
 huggingface-hub==0.20.3 
-GitPython==3.1.42
+GitPython==3.1.50
 gitdb==4.0.11
 grpcio==1.56.2
 grpcio-tools==1.56.2
